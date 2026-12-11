@@ -1,0 +1,11 @@
+# robots.txt para Meowy (App de Diario Emocional y Bienestar)
+User-agent: *
+Allow: /
+
+# Bloquear la indexación de páginas de términos, cookies y errores
+Disallow: /terminos.html
+Disallow: /cookies.html
+Disallow: /404.html
+
+# Ubicación del mapa del sitio web para buscadores
+Sitemap: https://beni84.github.io/Meowy/sitemap.xml
