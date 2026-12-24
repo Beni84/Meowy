@@ -117,20 +117,20 @@
 
                     <h2 class="h4 fw-bold mb-3" style="font-family: 'Fraunces', Georgia, serif;">5. Backups and Portability</h2>
                     <p class="text-muted mb-4">
-                        Since Meowy does not store copies of your writings on any server, backup is a manual feature that you control. The backup file is generated encrypted locally with a key derived from a password that you choose, and you can save or export it wherever you prefer.
+                        Since Meowy does not store copies of your writings on any server, backup is a manual feature that you control. The backup file is generated encrypted locally with a key derived from a password that you choose, and you can save or export it wherever you prefer. The backup also keeps some settings (such as the theme, the accent colour, the app language and which day late-night entries count for); never your PIN, your fingerprint or what you chose about usage data and crash reports.
                     </p>
 
                     <h2 class="h4 fw-bold mb-3" style="font-family: 'Fraunces', Georgia, serif;">6. Analytics, Diagnostics and Third-Party Services (Firebase)</h2>
                     <p class="text-muted mb-3">
-                        To understand how the app is used, improve it and fix errors, Meowy uses Google Firebase services. <strong>Usage data</strong> and <strong>crash reports</strong> are optional: when you open the app for the first time, a consent screen (“Before you start”) asks whether you want to share them. Both start off and you can change them anytime in <strong>Settings › Data you share</strong>. If you leave them off, the app does not send usage data or crash reports.
+                        To understand how the app is used, improve it and fix errors, Meowy uses Google Firebase services. <strong>Usage data</strong> and <strong>crash reports</strong> are optional: when you open the app for the first time, Meowy asks whether you want to share them (in the welcome or on the “Before you start” screen). Both start off and you can change them anytime in <strong>Settings › Privacy</strong>. If you leave them off, the app does not send usage data or crash reports.
                     </p>
                     <ul class="text-muted mb-3 ps-3">
                         <li class="mb-2"><strong>Firebase Analytics (usage data, only if you turn it on):</strong> Pseudonymized statistical data about interaction with the app: which screens open, which buttons are tapped, session duration, approximate country, technical details of the phone (model and Android version) and some app settings, such as the theme. It does not include your name, what you write or your mood.</li>
                         <li class="mb-2"><strong>Firebase Crashlytics (crash reports, only if you turn it on):</strong> If the app fails, it sends a technical report of the error (<em>crash log</em>) and the phone (model, Android version, app settings) so the problem can be found and fixed. Nothing you write.</li>
-                        <li class="mb-2"><strong>Firebase Remote Config:</strong> When you continue from the consent screen, Meowy downloads its content (questions, phrases, version notices and interface parameters) even if you turn nothing on. This download does not send your writings or your mood records.</li>
+                        <li class="mb-2"><strong>Firebase Remote Config:</strong> After that question, Meowy downloads its content (questions, phrases, version notices and interface parameters) even if you turn nothing on. This download does not send your writings or your mood records.</li>
                     </ul>
                     <p class="text-muted mb-4">
-                        <strong>Important:</strong> These services use a technical installation identifier (<em>Firebase Installation ID</em>), so the data they receive is pseudonymized: it does not carry your name, but it does carry that identifier. They do not receive the text of your journals or your recorded emotions. You can consult Google's privacy policy at: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="text-decoration-underline text-primary-custom fw-medium">https://policies.google.com/privacy</a>.
+                        <strong>Important:</strong> These services use a technical installation identifier (<em>Firebase Installation ID</em>), so the data they receive is pseudonymized: it does not carry your name, but it does carry that identifier. They do not receive the text of your journals or your recorded emotions. In Settings › Privacy you can “Reset identifier”: this phone gets a new one, but what was already sent is not deleted. You can consult Google's privacy policy at: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="text-decoration-underline text-primary-custom fw-medium">https://policies.google.com/privacy</a>.
                     </p>
 
                     <h2 class="h4 fw-bold mb-3" style="font-family: 'Fraunces', Georgia, serif;">7. Advertising and subscriptions</h2>
@@ -140,7 +140,7 @@
 
                     <h2 class="h4 fw-bold mb-3" style="font-family: 'Fraunces', Georgia, serif;">8. User Rights and Data Deletion (GDPR)</h2>
                     <p class="text-muted mb-4">
-                        In accordance with the General Data Protection Regulation (GDPR / EU) and the Spanish Organic Law on Personal Data Protection and Guarantee of Digital Rights (LOPDGDD), you have the right to access, rectify and erase your personal data. Your writings are on your phone: you can exercise your right to erasure by deleting notes within the app or by uninstalling the app. You can stop sharing usage data and crash reports at any time in Settings › Data you share. Regarding the pseudonymized technical analytics data and crash reports described in section 6, you can request additional information by writing to <a href="mailto:soporte.meowy@gmail.com" class="text-decoration-underline text-primary-custom fw-medium">soporte.meowy@gmail.com</a>.
+                        In accordance with the General Data Protection Regulation (GDPR / EU) and the Spanish Organic Law on Personal Data Protection and Guarantee of Digital Rights (LOPDGDD), you have the right to access, rectify and erase your personal data. Your writings are on your phone: you can exercise your right to erasure by deleting notes within the app, with “Delete all my data” (Settings › Security &amp; data) or by uninstalling the app. “Delete all my data” deletes your entries, your PIN and your settings from this phone, except the app language. It does not delete usage data or crash reports already sent, or backups you saved outside the phone. Until you uninstall the app, Firebase technical files remain with nothing you write (downloaded content and technical identifiers) and, if you had usage data or crash reports turned on, a technical send already in the queue could still go out. You can stop sharing usage data and crash reports at any time in Settings › Privacy. Regarding the pseudonymized technical analytics data and crash reports described in section 6, you can request additional information by writing to <a href="mailto:soporte.meowy@gmail.com" class="text-decoration-underline text-primary-custom fw-medium">soporte.meowy@gmail.com</a>.
                     </p>
 
                     <h2 class="h4 fw-bold mb-3" style="font-family: 'Fraunces', Georgia, serif;">9. Minors</h2>
@@ -172,7 +172,7 @@
             <div class="col-12">
                 <div class="footer-disclaimer">
                     <p class="mb-0 text-start opacity-75" style="line-height: 1.7; font-size: 0.88rem; color: #E5DCCB; text-align: justify;">
-                        <strong class="text-white">Usage information:</strong> Meowy is a personal journal and an everyday wellbeing and self-knowledge tool. It is not a medical or healthcare service and does not replace the care of a professional.
+                        <strong class="text-white">Usage information:</strong> Meowy is a personal journal and an everyday wellbeing tool. It is not a medical device or a health or emergency service, and it does not replace a professional. In an emergency, call your country's emergency number.
                     </p>
                 </div>
             </div>
