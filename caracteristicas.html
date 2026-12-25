@@ -121,7 +121,22 @@
         </div>
 
         <div class="col-lg-5 text-center hero-glow-aura">
-          <img src="images/home_meowy.webp" alt="Pantalla de inicio de Meowy: registro de ánimo y racha semanal" class="img-fluid hero-img-contained animate-up-down" loading="lazy">
+          <img
+            id="heroPreviewImg"
+            src="images/home_meowy.webp"
+            data-light-src="images/home_meowy.webp"
+            data-dark-src="images/home_meowy_dark.webp"
+            data-light-alt="Pantalla de inicio de Meowy en modo claro: registro de ánimo y racha semanal"
+            data-dark-alt="Pantalla de inicio de Meowy en modo oscuro: registro de ánimo y racha semanal"
+            alt="Pantalla de inicio de Meowy en modo claro: registro de ánimo y racha semanal"
+            class="img-fluid hero-img-contained animate-up-down"
+            loading="eager">
+          <div class="mt-3">
+            <div class="theme-preview-toggle" role="group" aria-label="Vista previa del tema de la app">
+              <button type="button" class="btn-theme-toggle active" data-theme-preview="light" aria-pressed="true">☀️ Claro</button>
+              <button type="button" class="btn-theme-toggle" data-theme-preview="dark" aria-pressed="false">🌙 Oscuro</button>
+            </div>
+          </div>
         </div>
 
       </div>
@@ -467,6 +482,22 @@
     }
 
     startAutoStats();
+
+    const heroPreviewImg = document.getElementById("heroPreviewImg");
+    const themeButtons = document.querySelectorAll(".btn-theme-toggle");
+    themeButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const mode = btn.getAttribute("data-theme-preview");
+        const isDark = mode === "dark";
+        heroPreviewImg.src = isDark ? heroPreviewImg.dataset.darkSrc : heroPreviewImg.dataset.lightSrc;
+        heroPreviewImg.alt = isDark ? heroPreviewImg.dataset.darkAlt : heroPreviewImg.dataset.lightAlt;
+        themeButtons.forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle("active", active);
+          b.setAttribute("aria-pressed", String(active));
+        });
+      });
+    });
   });
 </script>
 <button id="scrollToTopBtn" class="scroll-to-top" aria-label="Volver arriba">
