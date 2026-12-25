@@ -1282,3 +1282,73 @@ footer, .footer { background-color: var(--mw-bg); border-top: 1px solid var(--mw
   border-radius: 28px;
   border: 2px solid var(--mw-line, #E8DFCC);
 }
+
+/* Portada: hero 2 columnas, bloque «Lo que Meowy no hace» y selector Claro/Oscuro */
+.hero-home-shot {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 540px;
+  border-radius: 28px;
+  border: 2px solid var(--mw-line);
+  box-shadow: 0 20px 48px rgba(58, 46, 40, 0.12);
+}
+
+.meowy-not-card {
+  background-color: var(--mw-card);
+  border: 1px solid var(--mw-line);
+  border-radius: var(--mw-radius-card);
+}
+
+.meowy-not-list {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0;
+}
+
+.meowy-not-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  color: var(--mw-ink);
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+
+.theme-preview-toggle {
+  display: inline-flex;
+  gap: 0.4rem;
+  padding: 0.25rem;
+  border-radius: 999px;
+  background-color: var(--mw-card);
+  border: 1px solid var(--mw-line);
+}
+
+.btn-theme-toggle {
+  min-height: 44px;
+  padding: 0.4rem 1.1rem;
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background: transparent;
+  color: var(--mw-ink-soft);
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.btn-theme-toggle.active {
+  background-color: var(--mw-accent-soft);
+  color: var(--mw-accent-ink);
+  border-color: var(--mw-accent-ink);
+}
+
+.btn-theme-toggle:focus-visible {
+  outline: 3px solid var(--mw-accent-ink);
+  outline-offset: 2px;
+}
+
+@media (max-width: 991.98px) {
+  .hero-home-shot {
+    max-height: 460px;
+  }
+}
