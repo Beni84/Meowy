@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Declaración de Accesibilidad | Meowy</title>
+    <meta name="description" content="Qué funciona y qué falta en accesibilidad en Meowy: alto contraste, paleta de ánimo, letra legible, menos estímulos, gráficas como tabla y limitaciones conocidas.">
+    <link rel="canonical" href="https://beni84.github.io/Meowy/accesibilidad.html">
+    <link rel="alternate" hreflang="es" href="https://beni84.github.io/Meowy/accesibilidad.html">
+    <link rel="alternate" hreflang="en" href="https://beni84.github.io/Meowy/en/accesibilidad.html">
+    <link rel="alternate" hreflang="x-default" href="https://beni84.github.io/Meowy/accesibilidad.html">
+
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/icon-32.png">
+    <link rel="apple-touch-icon" href="images/icon-180.png">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Declaración de Accesibilidad | Meowy">
+    <meta property="og:description" content="Qué funciona y qué falta en accesibilidad en Meowy. Ajustes locales en tu móvil para leer y escribir con comodidad.">
+    <meta property="og:image" content="https://beni84.github.io/Meowy/images/og_meowy.webp">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Declaración de Accesibilidad | Meowy">
+    <meta name="twitter:description" content="Qué funciona y qué falta en accesibilidad en Meowy. Ajustes locales en tu móvil para leer y escribir con comodidad.">
+    <meta name="twitter:image" content="https://beni84.github.io/Meowy/images/og_meowy.webp">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="meowy-header">
+    <div class="header-container">
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="container">
+                <a class="navbar-brand logo-link d-inline-flex align-items-center" href="index.html">
+                    <img src="images/logo.svg" width="36" height="36" alt="Logo de Meowy" class="logo-icon me-2" loading="lazy">
+                    <span>Meowy</span>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html"><i class="bi bi-house-door me-1"></i> Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="caracteristicas.html"><i class="bi bi-bar-chart-line me-1"></i> Características</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="faq.html"><i class="bi bi-question-circle me-1"></i> FAQ</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="blog.html"><i class="bi bi-journal-text me-1"></i> Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacto.html"><i class="bi bi-envelope me-1"></i> Contacto</a>
+                        </li>
+                    </ul>
+
+                    <div class="d-flex align-items-center gap-2">
+                        <a class="btn-lang" href="en/accesibilidad.html" hreflang="en" lang="en" aria-label="English">EN</a>
+                        <a href="https://play.google.com/store/apps/details?id=app.meowy.mindshelter" target="_blank" rel="noopener noreferrer" class="btn btn-cta">
+                            <i class="bi bi-download me-1"></i> Comienza Gratis
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<main class="py-5 bg-light-zen">
+    <div class="container py-4">
+        <div class="row justify-content-center">
+            <div class="col-lg-9 col-xl-8">
+
+                <div class="text-center mb-5">
+                    <span class="section-kicker d-block mb-2">Qué funciona y qué falta</span>
+                    <h1 class="main-page-title mb-2">Declaración de Accesibilidad</h1>
+                    <p class="text-muted small mb-3">Última actualización: diciembre de 2026</p>
+                    <p class="main-page-text mx-auto">
+                        Queremos que Meowy sea cómoda de leer, escuchar y usar a tu ritmo. Aquí te contamos con claridad qué hemos construido y qué sigue pendiente.
+                    </p>
+                </div>
+
+                <div class="bg-white rounded-4 shadow-sm p-4 p-md-5 text-dark-zen" style="line-height: 1.7;">
+
+                    <h2 class="h4 fw-bold mb-3" style="font-family: 'Fraunces', Georgia, serif;">1. Qué puedes ajustar dentro de Meowy</h2>
+                    <p class="text-muted mb-3">
+                        En <strong>Ajustes › Accesibilidad</strong> puedes adaptar la pantalla y el ritmo de la app con una vista previa en directo:
+                    </p>
+                    <ul class="text-muted mb-4 ps-3">
+                        <li class="mb-2"><strong>Más contraste:</strong> texto más oscuro, bordes marcados en todos los botones, tarjetas y campos, y estados seleccionados bien diferenciados en modo claro y oscuro. En Android 14 o superior también respeta el alto contraste del sistema.</li>
+                        <li class="mb-2"><strong>Colores de ánimo fáciles de distinguir y marcas grandes:</strong> paleta alternativa en eje azul–naranja con símbolos de forma más visibles en calendarios y barras, y una marca propia para los días variados.</li>
+                        <li class="mb-2"><strong>Letra más legible:</strong> opción para usar <em>Atkinson Hyperlegible Next</em> con más espacio entre letras y líneas, además de soporte para texto grande del sistema hasta el 200 %.</li>
+                        <li class="mb-2"><strong>Menos estímulos y menos animaciones:</strong> modo más despejado en Inicio, colores suaves, sin huellas decorativas y cambio instantáneo sin animaciones.</li>
+                        <li class="mb-2"><strong>Más tiempo para leer:</strong> mantiene los avisos en pantalla hasta que los cierres y añade un botón «Continuar» en las pantallas de confirmación.</li>
+                    </ul>
+
+                    <h2 class="h4 fw-bold mb-3" style="font-family: 'Fraunces', Georgia, serif;">2. Lectores de pantalla, teclado y sin gestos obligatorios</h2>
+                    <ul class="text-muted mb-4 ps-3">
+                        <li class="mb-2"><strong>Gráficas como tabla:</strong> las ocho gráficas de Evolución incluyen un resumen descriptivo para TalkBack y un botón «Ver como tabla» con los mismos datos fila a fila.</li>
+                        <li class="mb-2"><strong>Sin gestos obligatorios:</strong> los controles deslizantes y el flujo de ánimo ofrecen botones «Disminuir» / «Aumentar» y «Día anterior» / «Día siguiente» además de acciones de accesibilidad.</li>
+                        <li class="mb-2"><strong>Teclado y foco visible:</strong> objetivos táctiles de al menos 48 dp, anillo de foco visible al navegar con teclado o Switch Access, y atajos <code>Ctrl+Intro</code> para guardar diarios y <code>Ctrl+F</code> para buscar en Mis días.</li>
+                    </ul>
+
+                    <h2 class="h4 fw-bold mb-3" style="font-family: 'Fraunces', Georgia, serif;">3. Privacidad de tus ajustes</h2>
+                    <p class="text-muted mb-4">
+                        Tus preferencias de accesibilidad se guardan solo en tu móvil. Nunca se envían a servicios de analítica ni a servidores externos. Si haces una copia cifrada <code>.meowy</code>, se incluyen para que al restaurarla en otro móvil mantengas tu configuración.
+                    </p>
+
+                    <h2 class="h4 fw-bold mb-3" style="font-family: 'Fraunces', Georgia, serif;">4. Qué falta y limitaciones conocidas</h2>
+                    <p class="text-muted mb-3">
+                        Preferimos ser claros y no prometer una accesibilidad completa donde todavía hay margen de mejora:
+                    </p>
+                    <ul class="text-muted mb-4 ps-3">
+                        <li class="mb-2"><strong>Páginas web abiertas dentro de la app:</strong> la ayuda, los términos, la privacidad y esta misma declaración se cargan en un visor web y pueden comportarse distinto al resto de pantallas nativas.</li>
+                        <li class="mb-2"><strong>Diálogos del sistema Android:</strong> la huella dactilar, los permisos del sistema y el selector de archivos dependen del diseño de cada fabricante.</li>
+                        <li class="mb-2"><strong>Pruebas con personas:</strong> hemos probado la app con comprobaciones automáticas y en dispositivos reales, pero seguimos recogiendo comentarios de personas que usan TalkBack, teclado y letra grande a diario para corregir detalles que puedan escaparse.</li>
+                    </ul>
+
+                    <h2 class="h4 fw-bold mb-3" style="font-family: 'Fraunces', Georgia, serif;">5. Si encuentras una barrera</h2>
+                    <p class="text-muted mb-0">
+                        Si algo te resulta difícil de leer, escuchar o pulsar en Meowy, escríbenos a <a href="mailto:soporte.meowy@gmail.com" class="text-decoration-underline text-primary-custom fw-medium">soporte.meowy@gmail.com</a> indicando la pantalla y el móvil que usas. Revisamos cada aviso para ir corrigiéndolo en siguientes versiones.
+                    </p>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="meowy-footer py-5" style="background-color: #1A1E2D; color: #D8CFC0;">
+    <div class="container">
+        <div class="row mb-4">
+            <div class="col-12">
+                <div class="footer-disclaimer">
+                    <p class="mb-0 text-start opacity-75" style="line-height: 1.7; font-size: 0.88rem; color: #E5DCCB; text-align: justify;">
+                        <strong class="text-white">Información de uso:</strong> Meowy es un diario personal y una herramienta de bienestar cotidiano. No es un dispositivo médico ni un servicio de salud o de emergencias, y no sustituye a un profesional. En una emergencia, llama al número de emergencias de tu país.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <hr class="my-4" style="border-top: 1px solid rgba(255, 255, 255, 0.08); opacity: 1;">
+
+        <div class="row align-items-center pt-2">
+            <div class="col-12 col-md-6 text-center text-md-start mb-3 mb-md-0">
+                <p class="copyright-text small mb-2 text-white" style="font-size: 0.9rem;">
+                    © 2026 Meowy. Todos los derechos reservados.
+                </p>
+                <div class="d-flex align-items-center justify-content-center justify-content-md-start gap-3 mt-1">
+                    <a href="https://www.instagram.com/my_meowy_app/" target="_blank" rel="noopener noreferrer" class="social-footer-link" aria-label="Instagram">
+                        <i class="bi bi-instagram fs-5"></i>
+                    </a>
+                    <a href="https://www.facebook.com/profile.php?id=61559661555806" target="_blank" rel="noopener noreferrer" class="social-footer-link" aria-label="Facebook">
+                        <i class="bi bi-facebook fs-5"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 text-center text-md-end">
+                <nav class="footer-nav" aria-label="Enlaces legales">
+                    <ul class="list-inline mb-0 footer-links">
+                        <li class="list-inline-item me-3">
+                            <a href="privacidad.html" class="text-decoration-none transition-link">Política de Privacidad</a>
+                        </li>
+                        <li class="list-inline-item me-3">
+                            <a href="terminos.html" class="text-decoration-none transition-link">Términos de Uso</a>
+                        </li>
+                        <li class="list-inline-item me-3">
+                            <a href="cookies.html" class="text-decoration-none transition-link">Política de Cookies</a>
+                        </li>
+                        <li class="list-inline-item">
+                            <a href="accesibilidad.html" class="text-decoration-none transition-link">Accesibilidad</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<button id="scrollToTopBtn" class="scroll-to-top" aria-label="Volver arriba">
+  <i class="bi bi-arrow-up-short"></i>
+</button>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    const scrollBtn = document.getElementById("scrollToTopBtn");
+    window.addEventListener("scroll", function() {
+      if (window.scrollY > 400) {
+        scrollBtn.classList.add("show");
+      } else {
+        scrollBtn.classList.remove("show");
+      }
+    });
+    scrollBtn.addEventListener("click", function() {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  });
+</script>
+</body>
+</html>
