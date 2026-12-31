@@ -37,6 +37,20 @@
           "@type": "Answer",
           "text": "Sí. Puedes descargar Meowy gratis y utilizar sus funciones principales de escritura y registro diario sin coste alguno. Meowy no muestra anuncios; en el futuro podría ofrecer una suscripción opcional."
         }
+      }, {
+        "@type": "Question",
+        "name": "¿Puedo crear mis propias etiquetas, anotar intensidad o usar un icono discreto?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. Desde Ajustes > Mis etiquetas puedes crear hasta 40 actividades y 40 emociones propias, reordenarlas u ocultar las del catálogo. También puedes marcar la intensidad de cada emoción del 1 al 5, usar «El día en cuatro toques» y cambiar el icono de Meowy en tu móvil por uno discreto (Notas o Diario)."
+        }
+      }, {
+        "@type": "Question",
+        "name": "¿Qué es el «Día gris» y cómo funcionan los recordatorios?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Puedes programar hasta 3 recordatorios locales con texto discreto en la pantalla bloqueada. Si tienes un día pesado, puedes activar el «Día gris» durante 24, 48 o 72 horas para que la app suavice colores, muestre menos tarjetas y pause todos los avisos."
+        }
       }]
     }
     </script>
@@ -202,12 +216,38 @@
                             </div>
                         </div>
 
+                        <div class="accordion-item border bg-white shadow-sm mb-3">
+                            <h3 class="accordion-header" id="hPrivacyFour">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#cPrivacyFour" aria-expanded="false" aria-controls="cPrivacyFour">
+                                    ¿Puedo cambiar el icono y el nombre de Meowy en mi móvil por uno más discreto?
+                                </button>
+                            </h3>
+                            <div id="cPrivacyFour" class="accordion-collapse collapse" aria-labelledby="hPrivacyFour" data-bs-parent="#accPrivacy">
+                                <div class="accordion-body faq-answer border-top-0">
+                                    <p class="mb-0">Sí. En <strong>Ajustes &gt; Icono en el móvil</strong> puedes elegir entre el icono original de Meowy o dos iconos neutros (<strong>Notas</strong> o <strong>Diario</strong>) para que pase más desapercibido en tu pantalla de inicio. La preferencia se guarda solo en tu teléfono.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item border bg-white shadow-sm mb-3">
+                            <h3 class="accordion-header" id="hPrivacyFive">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#cPrivacyFive" aria-expanded="false" aria-controls="cPrivacyFive">
+                                    ¿Puedo borrar todos mis datos de la app cuando quiera?
+                                </button>
+                            </h3>
+                            <div id="cPrivacyFive" class="accordion-collapse collapse" aria-labelledby="hPrivacyFive" data-bs-parent="#accPrivacy">
+                                <div class="accordion-body faq-answer border-top-0">
+                                    <p class="mb-0">Sí. En <strong>Ajustes &gt; Borrar todos mis datos</strong> puedes vaciar por completo tu diario, registros, etiquetas propias y ajustes en un paso (con confirmación previa). Como no guardamos copias en servidores, el borrado es definitivo en tu teléfono.</p>
+                                </div>
+                            </div>
+                        </div>
+
                     </div>
                 </div>
 
                 <div class="mb-5">
                     <h2 class="h4 fw-bold text-dark-zen mb-3 pb-2 border-bottom d-flex align-items-center" style="font-family: 'Fraunces', Georgia, serif;">
-                        <i class="bi bi-emoji-smile-fill text-accent me-2"></i> 3. Uso Diario y Registro de Ánimo
+                        <i class="bi bi-emoji-smile-fill text-accent me-2"></i> 3. Uso Diario, Registro de Ánimo y «A tu manera»
                     </h2>
 
                     <div class="accordion faq-custom-accordion" id="accMood">
@@ -220,7 +260,59 @@
                             </h3>
                             <div id="cMoodOne" class="accordion-collapse collapse" aria-labelledby="hMoodOne" data-bs-parent="#accMood">
                                 <div class="accordion-body faq-answer border-top-0">
-                                    <p class="mb-0">Abre la app, elige la opción que mejor represente cómo te sientes en la escala de la pantalla de inicio y añade, si quieres, las actividades del día o un breve comentario.</p>
+                                    <p class="mb-0">Desde la pantalla de inicio puedes guardar cómo te sientes en un solo toque eligiendo uno de los cinco estados de ánimo, o tocar <strong>Más detalles</strong> para añadir emociones, actividades, una nota breve o ajustar la fecha y la hora.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item border bg-white shadow-sm mb-3">
+                            <h3 class="accordion-header" id="hMoodEdit">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#cMoodEdit" aria-expanded="false" aria-controls="cMoodEdit">
+                                    ¿Puedo editar, borrar o cambiar la fecha de una entrada ya guardada?
+                                </button>
+                            </h3>
+                            <div id="cMoodEdit" class="accordion-collapse collapse" aria-labelledby="hMoodEdit" data-bs-parent="#accMood">
+                                <div class="accordion-body faq-answer border-top-0">
+                                    <p class="mb-0">Sí. En <strong>Mis días</strong> puedes abrir cualquier registro o nota de diario para editarlo o borrarlo. Además, al registrar un ánimo con «Más detalles» puedes cambiar la fecha y la hora si quieres anotar un momento de ayer o de horas antes.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item border bg-white shadow-sm mb-3">
+                            <h3 class="accordion-header" id="hMoodCustomTags">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#cMoodCustomTags" aria-expanded="false" aria-controls="cMoodCustomTags">
+                                    ¿Puedo crear mis propias actividades y emociones, ocultar las que no uso o cambiar su orden?
+                                </button>
+                            </h3>
+                            <div id="cMoodCustomTags" class="accordion-collapse collapse" aria-labelledby="hMoodCustomTags" data-bs-parent="#accMood">
+                                <div class="accordion-body faq-answer border-top-0">
+                                    <p class="mb-0">Sí. En <strong>Ajustes &gt; Mis etiquetas</strong> (o desde el botón «+» al registrar) puedes crear hasta 40 actividades y 40 emociones propias con su icono y categoría, reordenar cualquier etiqueta con botones de subir y bajar, u ocultar las del catálogo que no encajen contigo. Los nombres que creas se guardan cifrados solo en tu móvil.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item border bg-white shadow-sm mb-3">
+                            <h3 class="accordion-header" id="hMoodIntensity">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#cMoodIntensity" aria-expanded="false" aria-controls="cMoodIntensity">
+                                    ¿Qué es la intensidad por emoción (1 a 5)?
+                                </button>
+                            </h3>
+                            <div id="cMoodIntensity" class="accordion-collapse collapse" aria-labelledby="hMoodIntensity" data-bs-parent="#accMood">
+                                <div class="accordion-body faq-answer border-top-0">
+                                    <p class="mb-0">Es una opción voluntaria: al seleccionar emociones en tu registro o en un diario aparece el botón <strong>Añadir intensidad</strong>. Si lo despliegas, puedes marcar del 1 (suave) al 5 (fuerte) con qué fuerza sientes cada emoción. Si prefieres ir rápido, no tienes que tocarla.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item border bg-white shadow-sm mb-3">
+                            <h3 class="accordion-header" id="hMoodFourTaps">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#cMoodFourTaps" aria-expanded="false" aria-controls="cMoodFourTaps">
+                                    ¿Qué es «El día en cuatro toques»?
+                                </button>
+                            </h3>
+                            <div id="cMoodFourTaps" class="accordion-collapse collapse" aria-labelledby="hMoodFourTaps" data-bs-parent="#accMood">
+                                <div class="accordion-body faq-answer border-top-0">
+                                    <p class="mb-0">Es una pantalla rápida, disponible desde Inicio y desde el detalle de cada día, para anotar en segundos cómo vas de <strong>Descanso</strong>, <strong>Energía</strong> y <strong>Calma</strong> (del 1 al 5) y el <strong>clima de fuera</strong>, sin tener que escribir una sola palabra. Puedes rellenar solo los apartados que quieras.</p>
                                 </div>
                             </div>
                         </div>
@@ -233,7 +325,7 @@
                             </h3>
                             <div id="cMoodTwo" class="accordion-collapse collapse" aria-labelledby="hMoodTwo" data-bs-parent="#accMood">
                                 <div class="accordion-body faq-answer border-top-0">
-                                    <p class="mb-0">Escribir unas palabras te permite sacar las ideas de la cabeza. Con el tiempo, la app te mostrará qué hábitos suelen coincidir con tus días más tranquilos y cuáles con los más cansados.</p>
+                                    <p class="mb-0">Escribir unas palabras te permite sacar las ideas de la cabeza. Con el tiempo, la app te mostrará qué hábitos —incluidas tus actividades propias— suelen coincidir con tus días más tranquilos y cuáles con los más cansados.</p>
                                 </div>
                             </div>
                         </div>
@@ -294,7 +386,7 @@
 
                 <div class="mb-5">
                     <h2 class="h4 fw-bold text-dark-zen mb-3 pb-2 border-bottom d-flex align-items-center" style="font-family: 'Fraunces', Georgia, serif;">
-                        <i class="bi bi-cloud-rain-fill text-accent me-2"></i> 5. Días difíciles y patrones de pensamiento
+                        <i class="bi bi-cloud-rain-fill text-accent me-2"></i> 5. Días difíciles, Día gris y patrones de pensamiento
                     </h2>
 
                     <div class="accordion faq-custom-accordion" id="accDifficult">
@@ -308,6 +400,19 @@
                             <div id="cDifficultOne" class="accordion-collapse collapse" aria-labelledby="hDifficultOne" data-bs-parent="#accDifficult">
                                 <div class="accordion-body faq-answer border-top-0">
                                     <p class="mb-0">Puedes usar la tarjeta Abrazar tus nubes. Es una práctica opcional de escritura: cuentas lo que ha pasado, anotas el pensamiento que te da vueltas y pruebas a escribirlo de otra forma.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item border bg-white shadow-sm mb-3">
+                            <h3 class="accordion-header" id="hDifficultGray">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#cDifficultGray" aria-expanded="false" aria-controls="cDifficultGray">
+                                    ¿Qué es el «Día gris» y cómo funciona?
+                                </button>
+                            </h3>
+                            <div id="cDifficultGray" class="accordion-collapse collapse" aria-labelledby="hDifficultGray" data-bs-parent="#accDifficult">
+                                <div class="accordion-body faq-answer border-top-0">
+                                    <p class="mb-0">Es un modo tranquilo que puedes activar desde <strong>Ajustes &gt; Día gris</strong> durante 24, 48 o 72 horas. Mientras está activo, Meowy reduce las tarjetas de Inicio, suaviza el entorno y pausa todos los recordatorios para acompañarte sin exigirte nada. Puedes desactivarlo antes cuando te apetezca.</p>
                                 </div>
                             </div>
                         </div>
@@ -379,7 +484,56 @@
 
                 <div class="mb-5">
                     <h2 class="h4 fw-bold text-dark-zen mb-3 pb-2 border-bottom d-flex align-items-center" style="font-family: 'Fraunces', Georgia, serif;">
-                        <i class="bi bi-graph-up-arrow text-accent me-2"></i> 7. Estadísticas, Tendencias y Hábitos
+                        <i class="bi bi-journal-bookmark-fill text-accent me-2"></i> 7. Mis días, Búsqueda y «Un día como hoy»
+                    </h2>
+
+                    <div class="accordion faq-custom-accordion" id="accMyDays">
+
+                        <div class="accordion-item border bg-white shadow-sm mb-3">
+                            <h3 class="accordion-header" id="hMyDaysOne">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#cMyDaysOne" aria-expanded="false" aria-controls="cMyDaysOne">
+                                    ¿Qué encuentro en la pestaña «Mis días»?
+                                </button>
+                            </h3>
+                            <div id="cMyDaysOne" class="accordion-collapse collapse" aria-labelledby="hMyDaysOne" data-bs-parent="#accMyDays">
+                                <div class="accordion-body faq-answer border-top-0">
+                                    <p class="mb-0">Es tu archivo personal ordenado día a día: reúne tus registros de ánimo, emociones (con su intensidad si la añadiste), actividades, diarios y escalas de cuatro toques. Toca cualquier día para releerlo entero, editarlo o borrarlo.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item border bg-white shadow-sm mb-3">
+                            <h3 class="accordion-header" id="hMyDaysTwo">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#cMyDaysTwo" aria-expanded="false" aria-controls="cMyDaysTwo">
+                                    ¿Cómo busco entradas antiguas o guardo mis favoritas?
+                                </button>
+                            </h3>
+                            <div id="cMyDaysTwo" class="accordion-collapse collapse" aria-labelledby="hMyDaysTwo" data-bs-parent="#accMyDays">
+                                <div class="accordion-body faq-answer border-top-0">
+                                    <p class="mb-0">Usa el icono de la lupa en la parte superior de <strong>Mis días</strong> para buscar por palabras, emociones o actividades (incluidas tus etiquetas propias). Además, puedes marcar entradas con una estrella y filtrar por <strong>Solo con estrella</strong> para volver a ellas fácilmente.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item border bg-white shadow-sm mb-3">
+                            <h3 class="accordion-header" id="hMyDaysThree">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#cMyDaysThree" aria-expanded="false" aria-controls="cMyDaysThree">
+                                    ¿Qué es «Un día como hoy»?
+                                </button>
+                            </h3>
+                            <div id="cMyDaysThree" class="accordion-collapse collapse" aria-labelledby="hMyDaysThree" data-bs-parent="#accMyDays">
+                                <div class="accordion-body faq-answer border-top-0">
+                                    <p class="mb-0">Es una opción voluntaria en <strong>Ajustes &gt; Un día como hoy</strong>. Si la activas, cuando haya entradas pasadas te muestra en <strong>Mis días</strong> una tarjeta discreta con lo que anotaste hace un mes o un año, por si te apetece releerlo. Nunca envía notificaciones y puedes activarla o desactivarla cuando quieras.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="mb-5">
+                    <h2 class="h4 fw-bold text-dark-zen mb-3 pb-2 border-bottom d-flex align-items-center" style="font-family: 'Fraunces', Georgia, serif;">
+                        <i class="bi bi-graph-up-arrow text-accent me-2"></i> 8. Estadísticas, Tendencias y Hábitos (Evolución)
                     </h2>
 
                     <div class="accordion faq-custom-accordion" id="accStats">
@@ -441,7 +595,67 @@
 
                 <div class="mb-5">
                     <h2 class="h4 fw-bold text-dark-zen mb-3 pb-2 border-bottom d-flex align-items-center" style="font-family: 'Fraunces', Georgia, serif;">
-                        <i class="bi bi-gear-fill text-accent me-2"></i> 8. Copias de Seguridad y Ajustes
+                        <i class="bi bi-bell-fill text-accent me-2"></i> 9. Recordatorios y Avisos
+                    </h2>
+
+                    <div class="accordion faq-custom-accordion" id="accReminders">
+
+                        <div class="accordion-item border bg-white shadow-sm mb-3">
+                            <h3 class="accordion-header" id="hRemOne">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#cRemOne" aria-expanded="false" aria-controls="cRemOne">
+                                    ¿Puedo activar recordatorios discretos para acordarme de escribir?
+                                </button>
+                            </h3>
+                            <div id="cRemOne" class="accordion-collapse collapse" aria-labelledby="hRemOne" data-bs-parent="#accReminders">
+                                <div class="accordion-body faq-answer border-top-0">
+                                    <p class="mb-0">Sí. En <strong>Ajustes &gt; Recordatorios</strong> puedes configurar hasta 3 avisos locales eligiendo hora, días de la semana y destino. Incluye un modo de texto discreto para que la notificación en pantalla bloqueada no revele que es tu diario, un botón «Más tarde» y una pausa global cuando necesites silencio.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item border bg-white shadow-sm mb-3">
+                            <h3 class="accordion-header" id="hRemTwo">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#cRemTwo" aria-expanded="false" aria-controls="cRemTwo">
+                                    ¿Por qué a veces un recordatorio no llega a la hora exacta?
+                                </button>
+                            </h3>
+                            <div id="cRemTwo" class="accordion-collapse collapse" aria-labelledby="hRemTwo" data-bs-parent="#accReminders">
+                                <div class="accordion-body faq-answer border-top-0">
+                                    <p class="mb-0">Algunos fabricantes de Android restringen las apps en segundo plano para ahorrar batería. Dentro de <strong>Ajustes &gt; Recordatorios</strong> encontrarás un apartado de estado que revisa el permiso de notificaciones y el ahorro de batería de tu teléfono, con pasos para ajustarlo.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="mb-5">
+                    <h2 class="h4 fw-bold text-dark-zen mb-3 pb-2 border-bottom d-flex align-items-center" style="font-family: 'Fraunces', Georgia, serif;">
+                        <i class="bi bi-universal-access text-accent me-2"></i> 10. Accesibilidad y Comodidad Visual
+                    </h2>
+
+                    <div class="accordion faq-custom-accordion" id="accA11y">
+
+                        <div class="accordion-item border bg-white shadow-sm mb-3">
+                            <h3 class="accordion-header" id="hA11yOne">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#cA11yOne" aria-expanded="false" aria-controls="cA11yOne">
+                                    ¿Qué opciones de accesibilidad ofrece Meowy?
+                                </button>
+                            </h3>
+                            <div id="cA11yOne" class="accordion-collapse collapse" aria-labelledby="hA11yOne" data-bs-parent="#accA11y">
+                                <div class="accordion-body faq-answer border-top-0">
+                                    <p class="mb-2">En <strong>Ajustes &gt; Accesibilidad</strong> puedes activar al instante: <strong>mayor contraste</strong>, <strong>colores de ánimo fáciles de distinguir</strong>, <strong>marcas más grandes en calendarios</strong>, <strong>tipografía más legible</strong>, <strong>menos estímulos</strong>, <strong>quitar animaciones</strong> y <strong>más tiempo para leer mensajes</strong> (1×, 2× o 3×).</p>
+                                    <p class="mb-0">Meowy también funciona con TalkBack, tamaños de letra grandes y navegación sin gestos obligatorios. Puedes consultar el detalle completo en nuestra <a href="accesibilidad.html">Declaración de Accesibilidad</a>.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="mb-5">
+                    <h2 class="h4 fw-bold text-dark-zen mb-3 pb-2 border-bottom d-flex align-items-center" style="font-family: 'Fraunces', Georgia, serif;">
+                        <i class="bi bi-gear-fill text-accent me-2"></i> 11. Copias de Seguridad, Exportación y Ajustes
                     </h2>
 
                     <div class="accordion faq-custom-accordion" id="accSettings">
@@ -454,7 +668,20 @@
                             </h3>
                             <div id="cSetOne" class="accordion-collapse collapse" aria-labelledby="hSetOne" data-bs-parent="#accSettings">
                                 <div class="accordion-body faq-answer border-top-0">
-                                    <p class="mb-0">En los Ajustes puedes crear un archivo de copia de seguridad protegido con una contraseña que eliges tú. Solo tienes que guardarlo en tu nuevo teléfono o en tu nube privada e importarlo desde la app.</p>
+                                    <p class="mb-0">En <strong>Ajustes &gt; Exportar copia cifrada</strong> puedes crear un archivo <code>.meowy</code> protegido con una contraseña que eliges tú. Incluye tus registros de ánimo, diarios, etiquetas propias, intensidad, escalas de cuatro toques y preferencias. Solo tienes que guardarlo en tu nuevo teléfono o en tu nube privada e importarlo desde la app o en la pantalla de bienvenida.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item border bg-white shadow-sm mb-3">
+                            <h3 class="accordion-header" id="hSetExportPlain">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#cSetExportPlain" aria-expanded="false" aria-controls="cSetExportPlain">
+                                    ¿Puedo exportar mi diario para leerlo fuera de Meowy?
+                                </button>
+                            </h3>
+                            <div id="cSetExportPlain" class="accordion-collapse collapse" aria-labelledby="hSetExportPlain" data-bs-parent="#accSettings">
+                                <div class="accordion-body faq-answer border-top-0">
+                                    <p class="mb-0">Sí. En <strong>Ajustes &gt; Exportar diario legible</strong> puedes generar un archivo en texto plano o Markdown con tus notas para leerlo, imprimirlo o archivarlo donde prefieras, sin depender de la app.</p>
                                 </div>
                             </div>
                         </div>
@@ -480,7 +707,7 @@
                             </h3>
                             <div id="cSetThree" class="accordion-collapse collapse" aria-labelledby="hSetThree" data-bs-parent="#accSettings">
                                 <div class="accordion-body faq-answer border-top-0">
-                                    <p class="mb-0">Sí. En los Ajustes puedes cambiar entre el modo claro u oscuro, o elegir combinaciones de colores suaves (Menta, Brisa, Atardecer, Tierra).</p>
+                                    <p class="mb-0">Sí. Desde el icono de Ajustes (disponible en Inicio, Mis días y Evolución) puedes cambiar entre <strong>Claro</strong> (Papel y té), <strong>Oscuro</strong> (Azul medianoche) o <strong>Según el sistema</strong>, y elegir tu <strong>Color de acento</strong>. Todo se aplica al instante, sin reiniciar.</p>
                                 </div>
                             </div>
                         </div>
@@ -490,7 +717,7 @@
 
                 <div class="mb-5">
                     <h2 class="h4 fw-bold text-dark-zen mb-3 pb-2 border-bottom d-flex align-items-center" style="font-family: 'Fraunces', Georgia, serif;">
-                        <i class="bi bi-wifi-off text-accent me-2"></i> 9. Uso sin Internet
+                        <i class="bi bi-wifi-off text-accent me-2"></i> 12. Uso sin Internet e Idiomas
                     </h2>
 
                     <div class="accordion faq-custom-accordion" id="accOffline">
@@ -526,7 +753,7 @@
 
                 <div class="mb-5">
                     <h2 class="h4 fw-bold text-dark-zen mb-3 pb-2 border-bottom d-flex align-items-center" style="font-family: 'Fraunces', Georgia, serif;">
-                        <i class="bi bi-info-circle-fill text-accent me-2"></i> 10. Enfoque del Proyecto y Uso
+                        <i class="bi bi-info-circle-fill text-accent me-2"></i> 13. Enfoque del Proyecto y Uso
                     </h2>
 
                     <div class="accordion faq-custom-accordion" id="accHealth">
