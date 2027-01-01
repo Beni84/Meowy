@@ -39,7 +39,13 @@
     <!-- Base de Conocimiento y Preguntas Frecuentes (FAQ) -->
     <url>
         <loc>https://beni84.github.io/Meowy/faq.html</loc>
-        <lastmod>2026-12-25</lastmod>
+        <lastmod>2026-12-31</lastmod>
+    </url>
+
+    <!-- Declaración de Accesibilidad -->
+    <url>
+        <loc>https://beni84.github.io/Meowy/accesibilidad.html</loc>
+        <lastmod>2026-12-31</lastmod>
     </url>
 
     <url>
@@ -61,7 +67,11 @@
     </url>
     <url>
         <loc>https://beni84.github.io/Meowy/en/faq.html</loc>
-        <lastmod>2026-12-25</lastmod>
+        <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+        <loc>https://beni84.github.io/Meowy/en/accesibilidad.html</loc>
+        <lastmod>2026-12-31</lastmod>
     </url>
     <url>
         <loc>https://beni84.github.io/Meowy/articulo-diario-personal-tipos.html</loc>
